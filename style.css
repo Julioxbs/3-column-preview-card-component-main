@@ -1,0 +1,134 @@
+:root {
+    --gold-500: hsl(31, 77%, 52%);
+    --cyan-800: hsl(184, 100%, 22%);
+    --green-950: hsl(179, 100%, 13%);
+
+    /* Neutral */
+    --transparent-white: hsla(0, 0%, 100%, 0.75);
+    --gray-100: hsl(0, 0%, 95%);
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 400;
+    background: var(--gray-100);
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    font-size: 15px;
+}
+
+img {
+    display: block;
+    width: 64px;
+}
+
+main {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+.three-column {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(min(350px, 100%), 350px));
+    justify-content: center;
+}
+
+.column {
+    padding: 64px;
+}
+
+
+.content-title {
+    font-family: "Big Shoulders", sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    letter-spacing: 1px;
+    color: var(--gray-100);
+}
+
+.content-description {
+    color: var(--transparent-white);
+    line-height: 1.7;
+    letter-spacing: 0.5px;
+}
+
+.sedans {
+    background: var(--gold-500);
+    border-radius: 12px 0 0 12px;
+}
+
+.suvs {
+    background: var(--cyan-800);
+}
+
+.luxury {
+    background: var(--green-950);
+    border-radius: 0 12px 12px 0;
+}
+
+button {
+    border: 1px solid transparent;
+    background: var(--gray-100);
+    padding: 12px 24px;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-top: 84px;
+    cursor: pointer;
+    transition: background 160ms ease;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    border: 1px solid var(--gray-100);
+    background: transparent;
+    color: var(--gray-100);
+}
+
+.sedans-btn {
+    color: var(--gold-500);
+}
+
+.suvs-btn {
+    color: var(--cyan-800);
+}
+
+.luxury-btn {
+    color: var(--green-950);
+}
+
+@media (max-width: 1024px) {
+    main {
+        padding: 88px 24px;
+    }
+
+    .three-column {
+        grid-template-columns: minmax(min(380px, 100%), 380px);
+    }
+
+    .column {
+        padding: 48px;
+    }
+
+    .sedans {
+        border-radius: 12px 12px 0 0;
+    }
+
+    .luxury {
+        border-radius: 0 0 12px 12px;
+    }
+
+    button {
+        margin-top: 32px;
+    }
+}
